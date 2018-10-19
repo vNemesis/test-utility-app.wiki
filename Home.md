@@ -1,5 +1,3 @@
-# Test Utility App
-
 If your here then my human computer interaction module was wasted and I need to redesign the app :D 
 
 ## Getting Started
