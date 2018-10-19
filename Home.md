@@ -10,6 +10,8 @@ This Process is the same for both installation and updating
 2. Run the Installer
 3. Result!
 
+You can check the latest release in the app in the Settings > Info tab.
+
 ### Setup
 
 The App does not require any setting up however you may wish to configure some default settings to your liking
