@@ -3,10 +3,12 @@ The Test Plan Creator is used to create a test plan for Jira.
 ## Toolbar
 The toolbar contains the main functions of the Creator.
 
-![toolbar.png](https://github.com/HarmanU/test-utility-app/blob/master/docs/toolbar1.PNG)
+![toolbar1.png](https://github.com/HarmanU/test-utility-app/blob/master/docs/toolbar1.PNG)
 
-### Generate Jira Table
+### Generate
 Pretty self explanatory really
+
+![toolbar2.png](https://github.com/HarmanU/test-utility-app/blob/master/docs/toolbar2.PNG)
 
 ### Import / Export
 Use this to save Test plans outside the application. For example you can send someone a test plan and they can import it into there app.
@@ -14,6 +16,8 @@ Use this to save Test plans outside the application. For example you can send so
 It saves the plan in JSON so any JSON editor can be used to make changes if you wish (Not recommended however).
 
 The CSV option is used to export the Test Plan into a format that Jira can bulk import.
+
+![toolbar3.png](https://github.com/HarmanU/test-utility-app/blob/master/docs/toolbar3.PNG)
 
 ### Save / Load
 
