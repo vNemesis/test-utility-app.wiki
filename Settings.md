@@ -5,6 +5,8 @@ There are three main tabs:
 * Test Plan Creator
 * Misc
 
+# General
+
 ## General
 
 ### Notification Position
@@ -18,7 +20,7 @@ Here you can specify the Primary colour scheme for the application
 ### Dark Mode
 Here you can toggle the dark mode version of the app
 
-## Test Plan Creator
+# Test Plan Creator
 
 ### Default Assignee
 Set the default assignee for all test plans created in the app
@@ -40,3 +42,11 @@ Settings for the code generators
 
 ### Jira Table New Line
 This setting when enabled will automatically add a new line to the test purpose for the Jira table every X characters. this is to ensure the table does not render squashed in Jira by long test purposes.
+
+# Misc
+
+## Info
+Information about the app
+
+## Advanced
+Some rare use settings 
