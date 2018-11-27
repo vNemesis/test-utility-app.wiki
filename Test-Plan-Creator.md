@@ -21,7 +21,31 @@ The CSV option is used to export the Test Plan into a format that Jira can bulk 
 
 ### Save / Load
 
-This is used to save / load the plan within the application itself. You may use this for quick saving and loading. It is recommended that when you are done with a test plan that you export as JSON and save it like you would a word document.
+This is used to save / load the plan within the application itself, You may use this for quick saving and loading.
+
+**It is recommended that when you are done with a test plan that you export as JSON and save it like you would a word document.**
+
+## Plan Values
+
+These are values for the whole plan
+
+![plan values](https://github.com/HarmanU/test-utility-app/blob/master/docs/test_plan_test_values.png)
+
+* Applications is the app the test will be ran in
+* Assignee is the assignee of the sub-tasks
+* Jira Task ID is the ID of the task the sub-tasks will be attached to
+* Plan descriptions is for the internal save / load
+
+## Options
+
+The options collapse contains operations for the whole table of test items,
+
+![toolbar options](https://github.com/HarmanU/test-utility-app/blob/master/docs/test_plan_optionbar.png)
+
+* Ordering options enabled the re-ordering of test items
+* Autosave will save the plan automatically every time a change it made. (Saves to applications internal storage)
+* Bulk Add allows you to add multiple records with predefined data
+* Bulk operations lets you manipulate multiple test items at once
 
 ## Test Item
 
